@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ebe2d7">
+  <meta name="description" content="Booklet style wedding invitation theme.">
+  <title>Booklet Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="overline">Wedding Template</p>
+      <h1 class="brand-title">Booklet Type Design</h1>
+    </div>
+    <a class="top-button" id="topInviteLink" target="_blank" rel="noopener noreferrer">Open Invitation</a>
+  </header>
+
+  <main class="page-shell">
+    <section class="book-intro">
+      <div class="intro-card">
+        <p class="eyebrow" data-field="heroTag"></p>
+        <h2 class="couple-name" data-field="coupleDisplay"></h2>
+        <p class="lead" data-field="introCopy"></p>
+      </div>
+      <div class="summary-strip">
+        <article>
+          <span class="label">Date</span>
+          <strong data-field="dateLabel"></strong>
+        </article>
+        <article>
+          <span class="label">Time</span>
+          <strong data-field="dateTime"></strong>
+        </article>
+        <article>
+          <span class="label">Ceremony</span>
+          <strong data-field="ceremonyName"></strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="book-stage" aria-label="Wedding invitation booklet">
+      <div class="stage-inner">
+        <button class="nav-arrow prev" type="button" aria-label="Previous spread">&#8249;</button>
+        <div class="spread-track">
+          <article class="spread is-active" data-spread="0">
+            <section class="page page-cover page-image">
+              <img data-image="cover" alt="Invitation cover collage">
+              <div class="page-stamp">
+                <span>Save the date</span>
+                <strong data-field="dateLabel"></strong>
+              </div>
+            </section>
+            <section class="page page-notes page-text">
+              <p class="page-number">01</p>
+              <p class="page-kicker">The Celebration</p>
+              <h3 class="page-title" data-field="coupleDisplay"></h3>
+              <p class="script-line" data-field="familyNames"></p>
+              <div class="detail-stack">
+                <div>
+                  <span class="mini-label">When</span>
+                  <p><strong data-field="dateLabel"></strong><br><span data-field="dateTime"></span> · <span data-field="dateDay"></span></p>
+                </div>
+                <div>
+                  <span class="mini-label">Ceremony</span>
+                  <p><strong data-field="ceremonyName"></strong><br><span data-field="ceremonyAddress"></span></p>
+                </div>
+                <div>
+                  <span class="mini-label">Reception</span>
+                  <p><strong data-field="receptionName"></strong><br><span data-field="receptionAddress"></span></p>
+                </div>
+              </div>
+              <a class="page-button" id="spreadInviteLink" target="_blank" rel="noopener noreferrer">View full invite</a>
+            </section>
+          </article>
+
+          <article class="spread" data-spread="1">
+            <section class="page page-image soft-frame">
+              <img data-image="invitation" alt="Main invitation page">
+            </section>
+            <section class="page page-text page-program">
+              <p class="page-number">02</p>
+              <p class="page-kicker">Wedding Day Program</p>
+              <h3 class="page-title">A simple guide for your visit</h3>
+              <div class="timeline-list" id="timelineList"></div>
+              <div class="swatch-card">
+                <div>
+                  <span class="mini-label">Attire</span>
+                  <h4 data-field="dressCodeLabel"></h4>
+                  <p data-field="dressCodeNote"></p>
+                </div>
+                <div class="swatches" id="dressSwatches"></div>
+              </div>
+            </section>
+          </article>
+
+          <article class="spread" data-spread="2">
+            <section class="page page-image soft-frame">
+              <img data-image="entourage" alt="Entourage page">
+            </section>
+            <section class="page page-image soft-frame">
+              <img data-image="guide" alt="Guide page">
+            </section>
+          </article>
+        </div>
+        <button class="nav-arrow next" type="button" aria-label="Next spread">&#8250;</button>
+      </div>
+
+      <div class="spread-footer">
+        <div class="spread-labels" id="spreadDots" aria-label="Booklet spread navigation"></div>
+        <p class="footer-note">Designed as a flipbook-inspired wedding booklet that keeps the original invitation artwork while presenting the details in a more premium format.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="invitation-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
